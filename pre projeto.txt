@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Educação, Raça e Mobilidade Social</title>
+
+<style>
+body {font-family: Arial; margin:0; background:#f4f4f4;}
+header {background:#6a0dad;color:white;padding:20px;text-align:center;}
+nav {background:#333;padding:10px;text-align:center;}
+nav a {color:white;margin:10px;text-decoration:none;}
+section {padding:20px;}
+.card {background:white;padding:15px;margin:15px 0;border-radius:10px;}
+img {width:100%;border-radius:10px;}
+button {background:#6a0dad;color:white;border:none;padding:10px;border-radius:5px;}
+.login {text-align:center;margin-top:100px;}
+.hidden {display:none;}
+</style>
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="login">
+<h2>Login</h2>
+<input type="text" id="user" placeholder="Usuário"><br><br>
+<input type="password" id="pass" placeholder="Senha"><br><br>
+<button onclick="logar()">Entrar</button>
+<p id="erro"></p>
+</div>
+
+<!-- SITE -->
+<div id="site" class="hidden">
+
+<header>
+<h1>Educação, Raça e Mobilidade Social</h1>
+<p>#EducaçãoParaTodos</p>
+</header>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#problema">Problema</a>
+<a href="#solucao">Soluções</a>
+<a href="#campanha">Campanha</a>
+</nav>
+
+<section id="sobre">
+<div class="card">
+<h2>Sobre</h2>
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+<p>Este projeto mostra como desigualdades raciais e sociais afetam o acesso à educação no Brasil.</p>
+</div>
+</section>
+
+<section id="problema">
+<div class="card">
+<h2>Problema</h2>
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e">
+<p>Nem todos têm as mesmas oportunidades educacionais, especialmente mulheres negras e pessoas de baixa renda.</p>
+<button onclick="alert('A desigualdade educacional precisa ser combatida!')">Saiba mais</button>
+</div>
+</section>
+
+<section id="solucao">
+<div class="card">
+<h2>Soluções</h2>
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+<ul>
+<li>Educação pública de qualidade</li>
+<li>Políticas de inclusão</li>
+<li>Combate ao racismo</li>
+</ul>
+</div>
+</section>
+
+<section id="campanha">
+<div class="card">
+<h2>Campanha</h2>
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<p><strong>#EducaçãoParaTodos</strong></p>
+<p>"A educação deve ser um direito real."</p>
+</div>
+</section>
+
+</div>
+
+<script>
+// LOGIN SIMPLES (VOCÊ PODE MUDAR)
+function logar(){
+let u = document.getElementById("user").value;
+let p = document.getElementById("pass").value;
+
+if(u === "admin" && p === "1234"){
+document.getElementById("login").style.display="none";
+document.getElementById("site").classList.remove("hidden");
+}else{
+document.getElementById("erro").innerHTML="Login incorreto!";
+}
+}
+</script>
+
+</body>
+</html>
